@@ -173,7 +173,7 @@ def streak_card(u):
     total = u["contributionsCollection"]["contributionCalendar"]["totalContributions"]
     active = sum(1 for d in days if d["contributionCount"])
     cols = [("Total contributions", f"{total:,}", "past year", "#7aa2f7"),
-            ("Current streak", f"{current}", "days 🔥", "#ff9e64"),
+            ("Current streak", f"{current}", "days in a row", "#ff9e64"),
             ("Longest streak", f"{longest}", "days", "#bb9af7"),
             ("Active days", f"{active}", "past year", "#9ece6a")]
     body = []
