@@ -105,7 +105,7 @@ class Hrituparno:
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
+    <td colspan="2" valign="top">
       <h3>📰 NewsFlash X</h3>
       <sub>AI news platform</sub>
       <p>News aggregator with AI summaries, a glassmorphic UI and dark mode — runs entirely on free tiers.</p>
@@ -117,28 +117,8 @@ class Hrituparno:
       <a href="https://flask-news-app.vercel.app"><img src="https://img.shields.io/badge/Live_Demo-7aa2f7?style=flat-square&logo=vercel&logoColor=white" alt="Live demo" /></a>
       <a href="https://github.com/Hrituparno/Flask_News_App"><img src="https://img.shields.io/badge/Repo-24292e?style=flat-square&logo=github&logoColor=white" alt="Repo" /></a>
     </td>
-    <td width="50%" valign="top">
-      <h3>🌐 AI Translation Hub</h3>
-      <sub>Multilingual NLP</sub>
-      <p>Translation for 13+ Indian languages using NLLB-200 / MarianMT, with lazy loading and 8-bit quantization for low-RAM hosting.</p>
-      <p>
-        <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
-        <img src="https://img.shields.io/badge/Transformers-FFD21E?style=flat-square&logo=huggingface&logoColor=black" alt="Transformers" />
-        <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit" />
-      </p>
-      <a href="https://github.com/Hrituparno/AI-Translation-Hub"><img src="https://img.shields.io/badge/Repo-24292e?style=flat-square&logo=github&logoColor=white" alt="Repo" /></a>
-    </td>
   </tr>
 </table>
-
-<details>
-<summary><b>🧩 More projects</b></summary>
-<br/>
-
-- 🤖 **[AI Coding Generator](https://github.com/Hrituparno/AI_Coding_Generator)** — multi-agent coding assistant that plans, writes, debugs and reviews code (CrewAI + Gemini)
-- 💼 **[Portfolio](https://portfolio-zeta-bice-85.vercel.app)** — my personal developer portfolio ([repo](https://github.com/Hrituparno/portfolio))
-
-</details>
 
 <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/aqua.png" alt="divider" width="100%" />
 
