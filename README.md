@@ -144,12 +144,12 @@ class Hrituparno:
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Hrituparno/Hrituparno/output/stats.svg" alt="GitHub stats" width="49%" />
-<img src="https://raw.githubusercontent.com/Hrituparno/Hrituparno/output/langs.svg" alt="Most used languages" width="49%" />
+<img src="https://raw.githubusercontent.com/Hrituparno/Hrituparno/output/stats.png" alt="GitHub stats" width="49%" />
+<img src="https://raw.githubusercontent.com/Hrituparno/Hrituparno/output/langs.png" alt="Most used languages" width="49%" />
 
-<img src="https://raw.githubusercontent.com/Hrituparno/Hrituparno/output/streak.svg" alt="Contribution streak" width="98%" />
+<img src="https://raw.githubusercontent.com/Hrituparno/Hrituparno/output/streak.png" alt="Contribution streak" width="98%" />
 
-<img src="https://raw.githubusercontent.com/Hrituparno/Hrituparno/output/snake.svg" alt="Contribution snake" width="98%" />
+<img src="https://raw.githubusercontent.com/Hrituparno/Hrituparno/output/snake.gif" alt="Contribution snake" width="98%" />
 
 </div>
 

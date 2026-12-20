@@ -10,13 +10,14 @@ Env:   GITHUB_TOKEN, GH_USER (default: Hrituparno), MOCK=1 for offline preview
 import datetime as dt
 import json
 import os
+import subprocess
 import sys
 import urllib.request
 from html import escape
 from pathlib import Path
 
 USER = os.environ.get("GH_USER", "Hrituparno")
-FONT = "'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif"
+FONT = "Inter, 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif"
 BG, CARD_BORDER, TITLE, TEXT, MUTED = "#1a1b27", "#2a2e45", "#7aa2f7", "#c0caf5", "#565f89"
 ACCENTS = ["#7aa2f7", "#bb9af7", "#7dcfff", "#9ece6a", "#e0af68", "#f7768e", "#ff9e64", "#73daca"]
 
@@ -87,7 +88,7 @@ def frame(w, h, title, body, icon=""):
 <style>
   .t{{font-size:18px;font-weight:700;fill:{TITLE}}} .l{{font-size:14px;fill:{TEXT}}} .m{{font-size:12px;fill:{MUTED}}}
   .v{{font-size:14px;font-weight:700;fill:{TEXT}}} .big{{font-size:30px;font-weight:800;fill:{TEXT}}}
-  .row{{opacity:0;animation:in .6s ease forwards}}
+  .row{{animation:in .6s ease backwards}}
   @keyframes in{{from{{opacity:0;transform:translateX(-8px)}}to{{opacity:1;transform:none}}}}
 </style>
 <rect x="0.5" y="0.5" width="{w-1}" height="{h-1}" rx="12" fill="{BG}" stroke="{CARD_BORDER}"/>
@@ -118,9 +119,7 @@ def stats_card(u):
     total = c["contributionCalendar"]["totalContributions"]
     body.append(f'''<g transform="translate(405 120)">
   <circle r="46" fill="none" stroke="{CARD_BORDER}" stroke-width="8"/>
-  <circle r="46" fill="none" stroke="url(#g)" stroke-width="8" stroke-linecap="round" stroke-dasharray="289" stroke-dashoffset="289" transform="rotate(-90)">
-    <animate attributeName="stroke-dashoffset" from="289" to="40" dur="1.2s" fill="freeze"/>
-  </circle>
+  <circle r="46" fill="none" stroke="url(#g)" stroke-width="8" stroke-linecap="round" stroke-dasharray="289" stroke-dashoffset="40" transform="rotate(-90)"/>
   <text y="6" class="big" text-anchor="middle" style="font-size:24px">{total:,}</text>
   <text y="24" class="m" text-anchor="middle" style="font-size:10px">contributions</text>
 </g>
@@ -186,6 +185,8 @@ def streak_card(u):
                     f'<text x="{cx}" y="142" class="m" text-anchor="middle">{unit}</text></g>')
         if i:
             body.append(f'<line x1="{24 + 238 * i}" y1="62" x2="{24 + 238 * i}" y2="146" stroke="{CARD_BORDER}"/>')
+    stamp = dt.datetime.now(dt.timezone(dt.timedelta(hours=5, minutes=30))).strftime("Updated %d %b %Y")
+    body.append(f'<text x="952" y="36" class="m" text-anchor="end">{stamp}</text>')
     return frame(976, 170, "Contribution Streak", "".join(body))
 
 
@@ -196,6 +197,10 @@ def main():
     (out / "stats.svg").write_text(stats_card(u))
     (out / "langs.svg").write_text(langs_card(u))
     (out / "streak.svg").write_text(streak_card(u))
+    # PNG copies display everywhere, including the GitHub mobile app
+    for name in ("stats", "langs", "streak"):
+        subprocess.run(["rsvg-convert", "--zoom", "2", "-o", str(out / f"{name}.png"), str(out / f"{name}.svg")], check=True)
+    (out / "updated.txt").write_text(dt.datetime.now(dt.timezone.utc).isoformat())
     print("cards written to", out)
 
 

@@ -2,7 +2,8 @@ name: Profile cards
 
 on:
   schedule:
-    - cron: "17 */12 * * *"   # twice a day
+    - cron: "47 18 * * *"   # every day, 00:17 IST
+    - cron: "47 6 * * *"    # and 12:17 IST
   workflow_dispatch:
   push:
     branches: [main]
@@ -24,6 +25,9 @@ jobs:
         with:
           python-version: "3.12"
 
+      - name: Install renderer and fonts
+        run: sudo apt-get update -q && sudo apt-get install -y -q librsvg2-bin fonts-inter
+
       - name: Build stats cards
         run: python scripts/gen_cards.py dist
         env:
@@ -31,10 +35,11 @@ jobs:
           GH_USER: ${{ github.repository_owner }}
 
       - name: Build contribution snake
-        uses: Platane/snk/svg-only@v3
+        uses: Platane/snk@v3
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
+            dist/snake.gif?color_snake=#7aa2f7&color_dots=#1a1b27,#2a3a6b,#3d59a1,#7aa2f7,#bb9af7
             dist/snake.svg?palette=github-dark&color_snake=#7aa2f7&color_dots=#1a1b27,#2a3a6b,#3d59a1,#7aa2f7,#bb9af7
 
       - name: Publish to the output branch
