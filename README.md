@@ -78,6 +78,7 @@ class Hrituparno:
 <table>
   <tr>
     <td width="50%" valign="top">
+      <a href="https://scholarpulse-dun.vercel.app"><img src="assets/scholarpulse.png" alt="ScholarPulse cover" width="100%" /></a>
       <h3>🔬 ScholarPulse</h3>
       <sub>AI research assistant</sub>
       <p>Turns a research question into a cited literature review from arXiv — local LLM via Ollama, no cloud AI. 188 automated tests + CI.</p>
@@ -91,6 +92,7 @@ class Hrituparno:
       <a href="https://github.com/Hrituparno/scholarpulse-showcase"><img src="https://img.shields.io/badge/Showcase-24292e?style=flat-square&logo=github&logoColor=white" alt="Showcase" /></a>
     </td>
     <td width="50%" valign="top">
+      <a href="https://movie-recommendation-system-dl7j.onrender.com"><img src="assets/movie-recommender.png" alt="Movie Recommendation Service cover" width="100%" /></a>
       <h3>🎬 Movie Recommendation Service</h3>
       <sub>Recommender system · MovieLens 25M</sub>
       <p>Two-stage recommender (co-occurrence + ALS + content) with real-time events, Redis caching, cold-start handling and an offline evaluation harness.</p>
@@ -106,6 +108,7 @@ class Hrituparno:
   </tr>
   <tr>
     <td colspan="2" valign="top">
+      <a href="https://flask-news-app.vercel.app"><img src="assets/newsflash-x.png" alt="NewsFlash X cover" width="100%" /></a>
       <h3>📰 NewsFlash X</h3>
       <sub>AI news platform</sub>
       <p>News aggregator with AI summaries, a glassmorphic UI and dark mode — runs entirely on free tiers.</p>
