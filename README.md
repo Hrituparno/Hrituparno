@@ -3,6 +3,8 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:3d59a1,100:7aa2f7&height=200&section=header&text=Hrituparno%20Chakraborty&fontSize=42&fontColor=c0caf5&fontAlignY=36&desc=AI%20Engineer%20%E2%80%A2%20LLM%20%26%20Multi-Agent%20Systems%20%E2%80%A2%20Backend&descSize=16&descAlignY=56&animation=fadeIn" alt="Header banner" width="100%" />
 
+<img src="assets/avatar.png" alt="Hrituparno Chakraborty" width="160" />
+
 <a href="https://github.com/Hrituparno">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=700&color=7AA2F7&center=true&vCenter=true&width=620&lines=%3E+Building+full-stack+AI+products;%3E+LLMs+%7C+RAG+%7C+Multi-agent+systems;%3E+Django+%C2%B7+FastAPI+%C2%B7+Flask+%C2%B7+Next.js;%3E+Shipping+on+%240+free-tier+clouds+%E2%98%81%EF%B8%8F;%3E+Mentoring+CS+students+%40+Kalvium" alt="Typing SVG" />
 </a>
