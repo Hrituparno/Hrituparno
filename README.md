@@ -1,18 +1,15 @@
 <!-- ================= HEADER ================= -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:3d59a1,100:7aa2f7&height=200&section=header&text=Hrituparno%20Chakraborty&fontSize=42&fontColor=c0caf5&fontAlignY=36&desc=AI%20Engineer%20%E2%80%A2%20LLM%20%26%20Multi-Agent%20Systems%20%E2%80%A2%20Backend&descSize=16&descAlignY=56&animation=fadeIn" alt="Header banner" width="100%" />
+<img src="assets/header.svg" alt="Hrituparno Chakraborty — AI Engineer" width="100%" />
 
 <img src="assets/avatar.png" alt="Hrituparno Chakraborty" width="160" />
 
-<a href="https://github.com/Hrituparno">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=700&color=7AA2F7&center=true&vCenter=true&width=620&lines=%3E+Building+full-stack+AI+products;%3E+LLMs+%7C+RAG+%7C+Multi-agent+systems;%3E+Django+%C2%B7+FastAPI+%C2%B7+Flask+%C2%B7+Next.js;%3E+Shipping+on+%240+free-tier+clouds+%E2%98%81%EF%B8%8F;%3E+Mentoring+CS+students+%40+Kalvium" alt="Typing SVG" />
-</a>
+<img src="assets/typing.svg" alt="Building full-stack AI products · LLMs, RAG, multi-agent systems" width="620" />
 
 <p>
   <a href="https://www.linkedin.com/in/hrituparno-chakkraborty-6a0353230/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://portfolio-zeta-bice-85.vercel.app"><img src="https://img.shields.io/badge/Portfolio-Visit-7aa2f7?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-  <img src="https://komarev.com/ghpvc/?username=Hrituparno&label=Profile%20Views&color=bb9af7&style=for-the-badge" alt="Profile views" />
   <a href="https://github.com/Hrituparno?tab=followers"><img src="https://img.shields.io/github/followers/Hrituparno?label=Followers&style=for-the-badge&logo=github&color=9ece6a&logoColor=white" alt="GitHub followers" /></a>
 </p>
 
@@ -21,10 +18,10 @@
 
 </div>
 
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/aqua.png" alt="divider" width="100%" />
+<img src="assets/divider.svg" alt="" width="100%" />
 
 <!-- ================= ABOUT ================= -->
-## <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28" alt="wave" /> About Me
+## 👋 About Me
 
 ```python
 class Hrituparno:
@@ -46,7 +43,7 @@ class Hrituparno:
         return "Open to AI / ML Engineer roles — let's talk! 🚀"
 ```
 
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/aqua.png" alt="divider" width="100%" />
+<img src="assets/divider.svg" alt="" width="100%" />
 
 <!-- ================= TECH STACK ================= -->
 ## ⚡ Tech Stack
@@ -55,11 +52,27 @@ class Hrituparno:
 
 **Languages & Frameworks**
 
-<img src="https://skillicons.dev/icons?i=python,js,ts,postgres,django,flask,fastapi,nextjs,react,tailwind&theme=dark&perline=10" alt="Languages and frameworks" />
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+<img src="https://img.shields.io/badge/SQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL" />
+<img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" alt="Django" />
+<img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
+<img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" alt="Flask" />
+<img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
+<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+<img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
 
 **Data, Cloud & Tools**
 
-<img src="https://skillicons.dev/icons?i=sklearn,redis,vercel,git,github,githubactions,linux,vscode&theme=dark&perline=10" alt="Tools and cloud" />
+<img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="scikit--learn" />
+<img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" alt="Redis" />
+<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+<img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" />
+<img src="https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black" alt="Render" />
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+<img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions" />
+<img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
 
 **AI / LLM**
 
@@ -68,11 +81,10 @@ class Hrituparno:
 <img src="https://img.shields.io/badge/CrewAI-FF5A50?style=for-the-badge&logo=robotframework&logoColor=white" alt="CrewAI" />
 <img src="https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini" />
 <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit" />
-<img src="https://img.shields.io/badge/Neon_Postgres-00E599?style=for-the-badge&logo=postgresql&logoColor=black" alt="Neon Postgres" />
 
 </div>
 
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/aqua.png" alt="divider" width="100%" />
+<img src="assets/divider.svg" alt="" width="100%" />
 
 <!-- ================= PROJECTS ================= -->
 ## 🚀 Featured Projects
@@ -125,23 +137,23 @@ class Hrituparno:
   </tr>
 </table>
 
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/aqua.png" alt="divider" width="100%" />
+<img src="assets/divider.svg" alt="" width="100%" />
 
 <!-- ================= STATS ================= -->
 ## 📊 GitHub Analytics
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=Hrituparno&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true&bg_color=1a1b27" alt="GitHub stats" width="49%" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Hrituparno&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&bg_color=1a1b27" alt="Top languages" width="49%" />
+<img src="https://raw.githubusercontent.com/Hrituparno/Hrituparno/output/stats.svg" alt="GitHub stats" width="49%" />
+<img src="https://raw.githubusercontent.com/Hrituparno/Hrituparno/output/langs.svg" alt="Most used languages" width="49%" />
 
-<img src="https://streak-stats.demolab.com?user=Hrituparno&theme=tokyonight&hide_border=true&background=1a1b27" alt="GitHub streak" width="98%" />
+<img src="https://raw.githubusercontent.com/Hrituparno/Hrituparno/output/streak.svg" alt="Contribution streak" width="98%" />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Hrituparno&theme=tokyo-night&hide_border=true&area=true&bg_color=1a1b27" alt="Contribution activity graph" width="98%" />
+<img src="https://raw.githubusercontent.com/Hrituparno/Hrituparno/output/snake.svg" alt="Contribution snake" width="98%" />
 
 </div>
 
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/aqua.png" alt="divider" width="100%" />
+<img src="assets/divider.svg" alt="" width="100%" />
 
 <!-- ================= CONNECT ================= -->
 ## 🤝 Let's Connect
@@ -154,9 +166,9 @@ class Hrituparno:
 
 <br/><br/>
 
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Random dev quote" />
+<i>“First, solve the problem. Then, write the code.” — John Johnson</i>
 
 </div>
 
 <!-- ================= FOOTER ================= -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7aa2f7,50:3d59a1,100:1a1b27&height=120&section=footer" alt="Footer wave" width="100%" />
+<img src="assets/footer.svg" alt="" width="100%" />

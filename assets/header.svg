@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="240" viewBox="0 0 1000 240" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif">
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#1a1b27"/><stop offset=".55" stop-color="#3d59a1"/><stop offset="1" stop-color="#7aa2f7"/></linearGradient>
+ <linearGradient id="tx" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#c0caf5"/><stop offset="1" stop-color="#ffffff"/></linearGradient>
+</defs>
+<path fill="url(#bg)" d="M0 0H1000V170C850 230 700 150 500 185S150 220 0 175Z">
+ <animate attributeName="d" dur="8s" repeatCount="indefinite"
+  values="M0 0H1000V170C850 230 700 150 500 185S150 220 0 175Z;M0 0H1000V180C850 150 700 215 500 175S150 160 0 185Z;M0 0H1000V170C850 230 700 150 500 185S150 220 0 175Z"/>
+</path>
+<path fill="#7aa2f7" fill-opacity=".25" d="M0 190C200 160 350 225 520 195S820 160 1000 205V215C820 175 680 230 520 210S200 180 0 205Z"/>
+<text x="500" y="92" text-anchor="middle" font-size="46" font-weight="800" fill="url(#tx)" letter-spacing="-.5">Hrituparno Chakraborty
+ <animate attributeName="opacity" from="0" to="1" dur="1.2s" fill="freeze"/></text>
+<text x="500" y="132" text-anchor="middle" font-size="18" font-weight="600" fill="#c0caf5" letter-spacing="1.5">AI ENGINEER  •  LLM &amp; MULTI-AGENT SYSTEMS  •  BACKEND</text>
+</svg>
