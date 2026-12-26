@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="210" viewBox="0 0 480 210" font-family="Inter, 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif">
+<style>
+  .t{font-size:18px;font-weight:700;fill:#7aa2f7} .l{font-size:14px;fill:#c0caf5} .m{font-size:12px;fill:#565f89}
+  .v{font-size:14px;font-weight:700;fill:#c0caf5} .big{font-size:30px;font-weight:800;fill:#c0caf5}
+  .row{animation:in .6s ease backwards}
+  @keyframes in{from{opacity:0;transform:translateX(-8px)}to{opacity:1;transform:none}}
+</style>
+<rect x="0.5" y="0.5" width="479" height="209" rx="12" fill="#1a1b27" stroke="#2a2e45"/>
+<text x="24" y="36" class="t">GitHub Stats</text>
+<g class="row" style="animation-delay:0.10s"><circle cx="32" cy="69" r="5" fill="#7aa2f7"/><text x="48" y="74" class="l">Commits (last year)</text><text x="326" y="74" class="v" text-anchor="end">151</text></g><g class="row" style="animation-delay:0.22s"><circle cx="32" cy="95" r="5" fill="#bb9af7"/><text x="48" y="100" class="l">Pull requests</text><text x="326" y="100" class="v" text-anchor="end">36</text></g><g class="row" style="animation-delay:0.34s"><circle cx="32" cy="121" r="5" fill="#7dcfff"/><text x="48" y="126" class="l">Issues opened (last year)</text><text x="326" y="126" class="v" text-anchor="end">1</text></g><g class="row" style="animation-delay:0.46s"><circle cx="32" cy="147" r="5" fill="#9ece6a"/><text x="48" y="152" class="l">Public repositories</text><text x="326" y="152" class="v" text-anchor="end">8</text></g><g class="row" style="animation-delay:0.58s"><circle cx="32" cy="173" r="5" fill="#e0af68"/><text x="48" y="178" class="l">Stars earned</text><text x="326" y="178" class="v" text-anchor="end">0</text></g><g transform="translate(405 120)">
+  <circle r="46" fill="none" stroke="#2a2e45" stroke-width="8"/>
+  <circle r="46" fill="none" stroke="url(#g)" stroke-width="8" stroke-linecap="round" stroke-dasharray="289" stroke-dashoffset="40" transform="rotate(-90)"/>
+  <text y="6" class="big" text-anchor="middle" style="font-size:24px">194</text>
+  <text y="24" class="m" text-anchor="middle" style="font-size:10px">contributions</text>
+</g>
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7aa2f7"/><stop offset="1" stop-color="#bb9af7"/></linearGradient></defs>
+</svg>
