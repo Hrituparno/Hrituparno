@@ -106,6 +106,22 @@ class Hrituparno:
       <a href="https://github.com/Hrituparno/scholarpulse-showcase"><img src="https://img.shields.io/badge/Showcase-24292e?style=flat-square&logo=github&logoColor=white" alt="Showcase" /></a>
     </td>
     <td width="50%" valign="top">
+      <a href="https://haq-38wg.onrender.com"><img src="assets/haq.png" alt="Haq cover" width="100%" /></a>
+      <h3>💸 Haq (हक़)</h3>
+      <sub>AI agent · Fintech for India</sub>
+      <p>Catches money you're owed — failed UPI payments and late refunds. Reads messages and documents, finds the official rule, tracks the deadline and drafts the complaint. Guarded agent, grounded facts, measured on unseen messages.</p>
+      <p>
+        <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
+        <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+        <img src="https://img.shields.io/badge/Tesseract_OCR-5A5A5A?style=flat-square" alt="Tesseract OCR" />
+        <img src="https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white" alt="Ollama" />
+      </p>
+      <a href="https://haq-38wg.onrender.com"><img src="https://img.shields.io/badge/Live_Demo-7aa2f7?style=flat-square&logo=render&logoColor=white" alt="Live demo" /></a>
+      <a href="https://github.com/Hrituparno/haq"><img src="https://img.shields.io/badge/Repo-24292e?style=flat-square&logo=github&logoColor=white" alt="Repo" /></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <a href="https://movie-recommendation-system-dl7j.onrender.com"><img src="assets/movie-recommender.png" alt="Movie Recommendation Service cover" width="100%" /></a>
       <h3>🎬 Movie Recommendation Service</h3>
       <sub>Recommender system · MovieLens 25M</sub>
@@ -119,9 +135,7 @@ class Hrituparno:
       <a href="https://movie-recommendation-system-dl7j.onrender.com"><img src="https://img.shields.io/badge/Live_Demo-7aa2f7?style=flat-square&logo=render&logoColor=white" alt="Live demo" /></a>
       <a href="https://github.com/Hrituparno/Movie-Recommendation-System"><img src="https://img.shields.io/badge/Repo-24292e?style=flat-square&logo=github&logoColor=white" alt="Repo" /></a>
     </td>
-  </tr>
-  <tr>
-    <td colspan="2" valign="top">
+    <td width="50%" valign="top">
       <a href="https://flask-news-app.vercel.app"><img src="assets/newsflash-x.png" alt="NewsFlash X cover" width="100%" /></a>
       <h3>📰 NewsFlash X</h3>
       <sub>AI news platform</sub>
