@@ -9,7 +9,7 @@
 
 <p>
   <a href="https://www.linkedin.com/in/hrituparno-chakkraborty-6a0353230/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://portfolio-zeta-bice-85.vercel.app"><img src="https://img.shields.io/badge/Portfolio-Visit-7aa2f7?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://portfolio-nu-eosin-50.vercel.app"><img src="https://img.shields.io/badge/Portfolio-Visit-7aa2f7?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
   <a href="https://github.com/Hrituparno?tab=followers"><img src="https://img.shields.io/github/followers/Hrituparno?label=Followers&style=for-the-badge&logo=github&color=9ece6a&logoColor=white" alt="GitHub followers" /></a>
 </p>
 
@@ -139,10 +139,10 @@ class Hrituparno:
       <a href="https://flask-news-app.vercel.app"><img src="assets/newsflash-x.png" alt="NewsFlash X cover" width="100%" /></a>
       <h3>📰 NewsFlash X</h3>
       <sub>AI news platform</sub>
-      <p>News aggregator with AI summaries, a glassmorphic UI and dark mode — runs entirely on free tiers.</p>
+      <p>Groups the same story across Indian and international outlets, compares their wording and figures, and flags one-sided coverage. 30-day archive, offline reading and an on-device AI search, all on free tiers.</p>
       <p>
         <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white" alt="Flask" />
-        <img src="https://img.shields.io/badge/NewsAPI-2E7D32?style=flat-square" alt="NewsAPI" />
+        <img src="https://img.shields.io/badge/Neon-00E599?style=flat-square&logo=postgresql&logoColor=black" alt="Neon" />
         <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Vercel" />
       </p>
       <a href="https://flask-news-app.vercel.app"><img src="https://img.shields.io/badge/Live_Demo-7aa2f7?style=flat-square&logo=vercel&logoColor=white" alt="Live demo" /></a>
@@ -150,6 +150,16 @@ class Hrituparno:
     </td>
   </tr>
 </table>
+
+<img src="assets/divider.svg" alt="" width="100%" />
+
+<!-- ================= OPEN SOURCE ================= -->
+## 🌍 Open Source
+
+| Project | Contribution | Status |
+|---|---|---|
+| [crewAI](https://github.com/crewAIInc/crewAI) | [#11598](https://github.com/crewAIInc/crewAI/pull/11598): find the main query past a named window in `NL2SQLTool`, so writes are committed | In review |
+| [OpenLLMetry](https://github.com/traceloop/openllmetry) | [#4942](https://github.com/traceloop/openllmetry/pull/4942): record the request model when it is passed positionally (Aleph Alpha) | In review |
 
 <img src="assets/divider.svg" alt="" width="100%" />
 
@@ -175,7 +185,7 @@ class Hrituparno:
 <div align="center">
 
 <a href="https://www.linkedin.com/in/hrituparno-chakkraborty-6a0353230/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="https://portfolio-zeta-bice-85.vercel.app"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+<a href="https://portfolio-nu-eosin-50.vercel.app"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
 <a href="https://github.com/Hrituparno"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 
 <br/><br/>
