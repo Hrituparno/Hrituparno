@@ -65,7 +65,7 @@ class Hrituparno:
 
 **Data, Cloud & Tools**
 
-<img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="scikit--learn" />
+<img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="scikit-learn" />
 <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" alt="Redis" />
 <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
 <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" />
@@ -147,6 +147,23 @@ class Hrituparno:
       </p>
       <a href="https://flask-news-app.vercel.app"><img src="https://img.shields.io/badge/Live_Demo-7aa2f7?style=flat-square&logo=vercel&logoColor=white" alt="Live demo" /></a>
       <a href="https://github.com/Hrituparno/Flask_News_App"><img src="https://img.shields.io/badge/Repo-24292e?style=flat-square&logo=github&logoColor=white" alt="Repo" /></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://ai-translation-hub.onrender.com"><img src="assets/indiatranslate.png" alt="IndiaTranslate: learn an Indian language, one stop at a time" width="100%" /></a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🚂 IndiaTranslate</h3>
+      <sub>Language learning · NLP</sub>
+      <p>Short, game-like lessons in 13 Indian languages, plus a translator built on NLLB-200 and MarianMT with a FastAPI backend. The live demo runs the lessons; free-text translation needs a bigger server.</p>
+      <p>
+        <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
+        <img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black" alt="Hugging Face" />
+        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
+      </p>
+      <a href="https://ai-translation-hub.onrender.com"><img src="https://img.shields.io/badge/Live_Demo-7aa2f7?style=flat-square&logo=render&logoColor=white" alt="Live demo" /></a>
+      <a href="https://github.com/Hrituparno/AI-Translation-Hub"><img src="https://img.shields.io/badge/Repo-24292e?style=flat-square&logo=github&logoColor=white" alt="Repo" /></a>
     </td>
   </tr>
 </table>
